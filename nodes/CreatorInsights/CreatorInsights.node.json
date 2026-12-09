@@ -1,0 +1,18 @@
+{
+  "node": "n8n-nodes-creator-insights.creatorInsights",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Communication", "Analytics"],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://creatorinsights.mintlify.site/authentication"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://creatorinsights.mintlify.site/n8n-setup"
+      }
+    ]
+  }
+}

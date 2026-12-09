@@ -1,0 +1,59 @@
+{
+  "name": "n8n-nodes-creator-insights",
+  "version": "1.3.0",
+  "description": "Official n8n community node for Creator Insights — 100+ social media scrapers for AI agents (zero proxies needed), content repurposing, Saved Library, audits, competitor tracking, and multi-platform publishing.",
+  "keywords": [
+    "n8n-community-node-package",
+    "creator-insights",
+    "social-media",
+    "publishing",
+    "mcp",
+    "analytics",
+    "competitor-tracking"
+  ],
+  "license": "MIT",
+  "homepage": "https://creatorinsights.mintlify.site",
+  "author": {
+    "name": "Creator Insights",
+    "email": "sushanthsp526@gmail.com",
+    "url": "https://creatorinsights.in"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sushanthsp/n8n-nodes-creator-insights.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:tsc": "tsc && node scripts/copyAssets.cjs",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "npm run lint && npm run build",
+    "release": "n8n-node release",
+    "prepublishOnly": "npm run lint && npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/CreatorInsightsApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/CreatorInsights/CreatorInsights.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "^9.39.4",
+    "n8n-workflow": "^1.82.0",
+    "prettier": "^3.8.3",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
